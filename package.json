@@ -1,0 +1,25 @@
+{
+  "name": "sip-snug-showcase",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Frontend-only Sip & Snug coffee shop and admin dashboard showcase built with React and Vite.",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "vite build"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.4",
+    "vite": "^8.2.0"
+  }
+}
